@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import logo from "../Assets/e-cell logo.png"; // Import the logo
+import logo from "../Assets/e-cell logo.png"; 
 
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -27,7 +27,7 @@ const Header = () => {
           <span className={`block h-1 w-6 bg-white transition-all ${menuOpen ? "-rotate-45 -translate-y-2" : ""}`}></span>
         </button>
       </div>
-      {/* Mobile Menu */}
+      
       {menuOpen && (
         <nav className="md:hidden bg-black px-4 pt-2 pb-4 shadow">
           <a href="#hero" className="block py-2 hover:text-black text-white">Home</a>
