@@ -8,7 +8,7 @@ const Footer = () => {
     <footer className="bg-gray-900 text-gray-400">
       <div className="max-w-7xl mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-3 gap-8">
         
-        {/* Left Section */}
+        
         <div>
           <div className="flex items-center gap-2 mb-3">
             <div className="bg-indigo-600 text-white px-3 py-2 rounded-lg font-bold">E</div>
@@ -34,7 +34,7 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* Quick Links */}
+        
         <div>
           <h3 className="text-white font-semibold mb-4">Quick Links</h3>
           <ul className="space-y-2">
@@ -45,7 +45,7 @@ const Footer = () => {
           </ul>
         </div>
 
-        {/* Contact Info */}
+        
         <div>
           <h3 className="text-white font-semibold mb-4">Contact Info</h3>
           <ul className="space-y-3 text-sm">
@@ -57,7 +57,7 @@ const Footer = () => {
         </div>
       </div>
 
-      {/* Bottom Bar */}
+      
       <div className="border-t border-gray-700 text-center py-4 text-sm text-gray-500">
         © {new Date().getFullYear()} E-Cell RGPV. All rights reserved. Built with ❤️ for entrepreneurs.
       </div>
